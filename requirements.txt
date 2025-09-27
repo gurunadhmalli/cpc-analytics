@@ -1,0 +1,9 @@
+pandas
+numpy
+camelot-py[cv]
+pdfplumber
+fpdf
+matplotlib
+seaborn
+PyPDF2
+cryptography
